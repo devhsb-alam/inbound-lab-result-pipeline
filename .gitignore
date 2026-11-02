@@ -1,0 +1,48 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+config/master.key
+config/credentials/*.key
+
+# Local Bundler configuration and installed gems
+.bundle/
+vendor/bundle/
+
+# Rails runtime files
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+/storage/*
+!/storage/.keep
+
+# Database dumps and local databases
+*.dump
+*.sql
+*.sqlite3
+*.sqlite3-*
+Backend Challenge.pdf
+
+# Coverage and test artifacts
+/coverage/
+.rspec_status
+
+# Generated documentation and local tooling output
+/public/assets/
+/public/packs/
+/public/packs-test/
+/node_modules/
+/migration-error.log
+
+# Ruby and Rails temporary files
+*.gem
+.ruby-version
+.ruby-gemset
+
+# Editor and operating-system files
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
